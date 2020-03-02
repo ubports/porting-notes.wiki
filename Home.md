@@ -1,0 +1,3 @@
+This repo aims to keep notes about the status of Ubuntu Touch ports to various devices and random information pieces that may be useful during porting but is not suitable or ready yet to be included into the documentation.
+
+Feel free to create a page for your device and include it into the device table as long as the device can boot to SSH console or graphics. At the very least, please include the current port status and links to the corresponding source repositories. Any information about device specifics and workarounds that can help to those wishing to join the porting or work on a similar device is also considered useful.
