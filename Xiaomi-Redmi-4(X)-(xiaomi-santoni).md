@@ -13,19 +13,20 @@
 |   Dimensions | 139.2 mm (5.48 in) (h)<br>70 mm (2.76 in) (w)<br>8.7 mm (0.34 in) (d) |
 
 ### Port status
-|        Component | Status | Details |
-|-----------------:|:------:|---------|
-|         AppArmor |    Y   |         |
-|     Boot into UI |    Y   |         |
-|           Camera |    Y   |         |
-|   Cellular Calls |    Y   |         |
-|    Cellular Data |    Y   |         |
-|              GPS |    Y   |         |
-|          Sensors |    Y   |         |
-|            Sound |    Y   |         |
-| UBPorts Recovery |    Y   |         |
-|         Vibrator |    Y   |         |
-|            Wi-Fi |    Y   |         |
+|         Component | Status | Details            |
+|------------------:|:------:|--------------------|
+|          AppArmor |    Y   |                    |
+|      Boot into UI |    Y   |                    |
+|            Camera |    Y   | Requires gst-droid |
+|    Cellular Calls |    Y   |                    |
+|     Cellular Data |    Y   |                    |
+|               GPS |    Y   |                    |
+|           Sensors |    Y   |                    |
+|             Sound |    Y   |                    |
+| UBPorts Installer |    N   |                    |
+|  UBPorts Recovery |    Y   |                    |
+|          Vibrator |    Y   |                    |
+|             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
 Danct12
