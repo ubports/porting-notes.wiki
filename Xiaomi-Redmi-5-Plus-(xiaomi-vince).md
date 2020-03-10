@@ -21,7 +21,7 @@ Front Camera | 5 MP
 |            Camera |    N   |  		  |
 |    Cellular Calls |    Y   |                    |
 |     Cellular Data |    Y   |                    |
-|               GPS |    ?   |                    |
+|               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
@@ -31,10 +31,10 @@ Front Camera | 5 MP
 |         Bluetooth |    Y   |                    |
 
 ### Maintainer(s)
-BirdZhang
+BirdZhang,Bartek
 
 ### Contributor(s)
-Bartek, Asdew 
+Asdew 
 
 ### Source repos
 https://github.com/ubports-on-vince
