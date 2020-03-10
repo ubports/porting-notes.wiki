@@ -18,7 +18,7 @@ Front Camera | 5 MP
 |------------------:|:------:|--------------------|
 |          AppArmor |    Y   |                    |
 |      Boot into UI |    Y   |                    |
-|            Camera |    N   |  				  |
+|            Camera |    N   |  		  |
 |    Cellular Calls |    Y   |                    |
 |     Cellular Data |    Y   |                    |
 |               GPS |    ?   |                    |
@@ -31,7 +31,10 @@ Front Camera | 5 MP
 |         Bluetooth |    Y   |                    |
 
 ### Maintainer(s)
-BirdZhang, Bartek, Asdew 
+BirdZhang
+
+### Contributor(s)
+Bartek, Asdew 
 
 ### Source repos
 https://github.com/ubports-on-vince
