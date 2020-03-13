@@ -23,7 +23,7 @@
 |          AppArmor |    Y   | If enabled, apps don't work, viceversa, if not all apps work |
 |      Boot into UI |    Y   |                    |
 |            Camera |    Y   |                    |
-|    Cellular Calls |    Y   |                    |
+|    Cellular Calls |    Y   | Both SIMs work     |
 |     Cellular Data |    Y   |                    |
 |               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
@@ -37,4 +37,6 @@
 Guf 
 
 ### Source repos
-https://github.com/ubports-mido
+Halium status: (https://github.com/Halium/projectmanagement/issues/54)[https://github.com/Halium/projectmanagement/issues/54]
+Device repo: [https://github.com/Halium/android_device_bq_tenshi](https://github.com/Halium/android_device_bq_tenshi)
+Kernel repo: [https://github.com/Halium/android_kernel_bq_msm8937]
