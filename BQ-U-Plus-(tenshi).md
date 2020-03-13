@@ -37,6 +37,8 @@
 Guf 
 
 ### Source repos
-Halium status: [https://github.com/Halium/projectmanagement/issues/54]
-Device repo: [https://github.com/Halium/android_device_bq_tenshi]
-Kernel repo: [https://github.com/Halium/android_kernel_bq_msm8937]
+Halium status: [https://github.com/Halium/projectmanagement/issues/54](https://github.com/Halium/projectmanagement/issues/54)
+
+Device repo: [https://github.com/Halium/android_device_bq_tenshi](https://github.com/Halium/android_device_bq_tenshi]
+
+Kernel repo: [https://github.com/Halium/android_kernel_bq_msm8937](https://github.com/Halium/android_kernel_bq_msm8937)
