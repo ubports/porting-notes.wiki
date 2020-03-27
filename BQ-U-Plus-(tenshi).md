@@ -20,7 +20,7 @@
 ### Port status
 |         Component | Status | Details            |
 |------------------:|:------:|--------------------|
-|          AppArmor |    Y   | If enabled, apps don't work, viceversa, if not all apps work |
+|          AppArmor |    Y   |
 |      Boot into UI |    Y   |                    |
 |            Camera |    Y   |                    |
 |    Cellular Calls |    Y   | Both SIMs work     |
