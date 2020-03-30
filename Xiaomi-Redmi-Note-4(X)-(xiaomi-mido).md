@@ -23,7 +23,7 @@
 |          AppArmor |    Y   |                    |
 |      Boot into UI |    Y   |                    |
 |            Camera |    N   |                    |
-|    Cellular Calls |    N   |                    |
+|    Cellular Calls |    Y   |                    |
 |     Cellular Data |    Y   |                    |
 |               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
