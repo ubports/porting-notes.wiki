@@ -9,11 +9,17 @@ This page attempts to collect information regarding current Halium 9 development
 * `make halium-boot`
 * either use Erfan's generic systemimage (https://t.me/ErfanGSI) or `make systemimage` to compile your own
 
-### Current status:
+### Current status
 * LXC container starts at least on one device, test_hwc2 works
 * Only UBPorts rootfs has been tested and it needs modifications:
   * pull in packages compiled against Android 8/9 header files
   * mount scripts and custom LXC android container config (more to follow)
+
+### UBPorts rootfs
+The changes needed to UBPorts rootfs with Halium 9 are collected as debos tool configuration in the following repo: <br>
+https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9
+
+Prebuilt rootfs tarballs can be found in the [releases tab](https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9/releases).
 
 ### Implementation notes
 Currently all hybris/halium specific patches to LineageOS repos are kept in https://github.com/Halium/hybris-patches and need to be applied manually instead of forking individual repositories as before.
