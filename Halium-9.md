@@ -1,0 +1,40 @@
+This page attempts to collect information regarding current Halium 9 development which is not integrated into Halium documentation yet. Porters are expected to partly follow Halium documentation with changes described here.
+
+### Basic steps 
+* Initialize the repo: repo init -u https://github.com/Halium/android -b halium-9.0 --depth=1
+* Create local manifest for your device and do repo sync
+* To apply patches run th script while being in Halium root folder: <br> `hybris-patches/apply-patches.sh --mb`
+* Make your device tree inherit from halium.mk instead of full_base_* and remove Java-dependent parts (see https://github.com/ubports-on-fxtec-pro1/android_device_fxtec_pro1/commit/b71de9a1307b094263b6d640a6b87bac4ab8bb18, https://github.com/ubports-on-fxtec-pro1/proprietary_vendor_idealte/commit/65cfe7583aaa886709b6142d8b79c276a3028ad9 as example)
+* If your Android 9 device is system-as-root (A/B device), you will likely need this kernel change: https://github.com/sailfish-on-fxtecpro1/kernel-fxtec-pro1/commit/4995be221047acf5b40610e5c4eacf4b75434500. Otherwise kernel skips ramdisk and boots directly into /system partition
+* `make halium-boot`
+* either use Erfan's generic systemimage (https://t.me/ErfanGSI) or `make systemimage` to compile your own
+
+### Current status:
+* LXC container starts at least on one device, test_hwc2 works
+* Only UBPorts rootfs has been tested and it needs modifications:
+  * pull in packages compiled against Android 8/9 header files
+  * mount scripts and custom LXC android container config (more to follow)
+
+### Implementation notes
+Currently all hybris/halium specific patches to LineageOS repos are kept in https://github.com/Halium/hybris-patches and need to be applied manually instead of forking individual repositories as before.
+An attempt was made to deviate as little as possible from mer-hybris setup to keep changes small
+system/core has ueventd reenabled to run inside LXC, but otherwise keeps many Mer patches and would not mount core filesystems by itself, so LXC config has to be adjusted to do that
+Large part of former LXC pre-start.sh script is not relevant anymore as system image is read-only and becomes root of container instead of unpacked ramdisk as before
+
+### Generating udev rules
+```
+DEVICE=lavender # replace with your device codename
+cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | sed -e 's/^\/dev\///' | awk '{printf "ACTION==\"add\", KERNEL==\"%s\", OWNER=\"%s\", GROUP=\"%s\", MODE=\"%s\"\n",,,,}' | sed -e 's/\r//' >/etc/udev/rules.d/70-$DEVICE.rules
+```
+
+### Troubleshooting common issues
+
+#### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
+Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0
+
+* tty: check before stopping kthread
+* tty: move tty_port workqueue to be a kthread
+* tty: add tty_port_set_policy function
+* serial: msm_serial_hs: Protect spurious irqs after wakeup irq enablement
+* msm_serial_hs: make the Bluetooth tty thread RT
+* Make msm_serial_hs RT to improve bluetooth performance
