@@ -15,6 +15,7 @@ This page attempts to collect information regarding current Halium 9 development
 * Only UBPorts rootfs has been tested and it needs modifications:
   * pull in packages compiled against Android 8/9 header files
   * mount scripts and custom LXC android container config (more to follow)
+* More info on [to-do list](https://docs.google.com/spreadsheets/d/1iljMbmmxNcSvgXWO5SwFDTRR4W00GTle2FmByNwJGs0).
 
 ### UBPorts rootfs
 The changes needed to UBPorts rootfs with Halium 9 are collected as debos tool configuration in the following repo: <br>
