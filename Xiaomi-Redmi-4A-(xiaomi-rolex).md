@@ -24,7 +24,7 @@
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
-|  UBPorts Recovery |    N   |                    |
+|  UBPorts Recovery |    Y   |                    |
 |          Vibrator |    Y   |                    |
 |             Wi-Fi |    Y   |                    |
 
@@ -36,3 +36,6 @@ https://github.com/areyoudeveloper1
 
 ### CI builds
 https://github.com/areyoudeveloper1/ubports-ci
+
+### Notes:
+To download artifacts from ci need login github account
