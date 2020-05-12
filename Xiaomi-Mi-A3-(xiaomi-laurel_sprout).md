@@ -34,8 +34,8 @@
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-mintphin
-maffeen
+- mintphin
+- maffeen
 
 ### Source repos
 [https://github.com/mintphin/lunecrash](https://github.com/mintphin/lunecrash)
