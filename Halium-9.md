@@ -1,4 +1,4 @@
-This page attempts to collect information regarding current Halium 9 development which is not integrated into Halium documentation yet. Porters are expected to partly follow Halium documentation with changes described here.
+This page attempts to collect information regarding current Halium 9 development which is not integrated into Halium documentation yet. Porters are expected to partly follow [Halium documentation](https://docs.halium.org/en/latest/) with changes described here.
 
 ### Basic steps 
 * Initialize the repo: repo init -u https://github.com/Halium/android -b halium-9.0 --depth=1
