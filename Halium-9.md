@@ -46,3 +46,7 @@ Revert the following tty-related commits: https://github.com/moto-SDM660/android
 * `Revert "serial: msm_serial_hs: Protect spurious irqs after wakeup irq enablement"` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/9ab188925a3d36551cb4a811acc36ab51ab9eac2))
 * `msm_serial_hs: make the Bluetooth tty thread RT` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/f96334676cd13f3fa0bbeecda3b97f1bf6254c2d))
 * `Make msm_serial_hs RT to improve bluetooth performance` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/48ef27609a4096c6369310be07056de2a1274fad))
+
+#### Qualcomm devices with Linux kernel 3.18 panic with CONFIG_VT enabled
+Revert the tty-related commits
+* Example for the [android_kernel_oneplus_msm8996](https://github.com/OP3-Halium/android_kernel_oneplus_msm8996/commit/e3baae0ccea2443666f2d374ee2eaa928cfe134e) - OP3(T)
