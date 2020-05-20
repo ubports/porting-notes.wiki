@@ -23,9 +23,9 @@
 |          AppArmor |    Y   |                    |
 |      Boot into UI |    Y   |                    |
 |            Camera |    Y   | Requires gst-droid |
-|    Cellular Calls |    N   |                    |
+|    Cellular Calls |    Y   |                    |
 |     Cellular Data |    N   |                    |
-|               GPS |    Y   |                    |
+|               GPS |    N   |                    |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
