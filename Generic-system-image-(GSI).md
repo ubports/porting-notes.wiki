@@ -1,8 +1,8 @@
 ### What is GSI?
-First of all i should mention ubports GSI definition is different from android, but both are generic.  
-ubports root file system was always generic and works for most cases, but devs were porting halium system image to add device specific (HALs and configs) support to ubports Android container.  
-But after project treble which introduced in android 8, all device specific parts of android system image moved to vendor partition and we can use "Generic system images" over one vendor partition.  
-In halium version 9 we use this adventure and have a totally generic system image + root file system.  
+First of all, I should mention ubports GSI definition is different from android, but both are generic.  
+ubports root file system was always generic and works for most cases, but devs were porting halium system image to add device-specific (HALs and configs) support to ubports Android container.  
+But after project treble which introduced in android 8, all device-specific parts of android system image moved to vendor partition and we can use "Generic system images" over one vendor partition.  
+In halium version 9, we use this adventure and have a totally generic system image + root file system.  
 
 ### What phones can use halium 9 and GSI?
 Halium version 9 is basically for phones released with android 8 or later, in other words devices with vendor partition.  
@@ -10,17 +10,17 @@ Devices without vendor partition or released before android 8 is suggested to se
 
 ### Requirements for using GSI?
 The only Requirement of booting GSI is having Halium patched kernel. See Kernel patching section  
-Keep in mind having android 9 firmware installed on device as GSI base is mandatory (GSI can be used on android 8.0 and 8.1 vendors but experimental and not supported yet)  
+Keep in mind having android 9 firmware installed on the device as GSI base is mandatory (GSI can be used on android 8.0 and 8.1 vendors but experimental and not supported yet)  
 
 ### Download link:
 https://build.lolinet.com/file/halium/GSI/
 
 ### How to install GSI?
-* FORMAT data in custom recovery (TWRP recommanded)
+* FORMAT data in custom recovery (TWRP recommended)
 * Flash halium-boot.img of your device
 * Flash GSI zip
 
-### How to build patch kernel or halium-boot?
+### How to build patched kernel or halium-boot?
 there's 2 way of building kernel, first is using halium boot which requires downloading full halium source. see [Halium-9](https://github.com/ubports/porting-notes/wiki/Halium-9)  
 
 or just build kernel standalone:
@@ -51,7 +51,7 @@ or just build kernel standalone:
   * Pick [anbox Binder](https://github.com/ubports-lavender/kernel/commit/4f1985f0864418b59a87fedff7ebf3d59d9f6c93) and [configs](https://github.com/ubports-lavender/kernel/commit/31eafeddb9ca2015546c17fc1c665955c13214d9)
 
 ### Troubleshooting:
-* if device crashed to "Failed to boot" on networks, flash [Halium-boot_no_console_patch](https://build.lolinet.com/file/halium/GSI/tools/Halium-boot_no_console_patch.zip)
+* If device crashed to "Failed to boot" on networks, flash [Halium-boot_no_console_patch](https://build.lolinet.com/file/halium/GSI/tools/Halium-boot_no_console_patch.zip)
 * Password is "phablet"
 * To connect to shell use `ssh phablet@10.15.19.82`
 * In order to get camera working need to run commands blew in terminal:
