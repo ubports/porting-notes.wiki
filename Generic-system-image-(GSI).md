@@ -7,10 +7,12 @@ In halium version 9, we use this adventure and have a totally generic system ima
 ### What phones can use halium 9 and GSI?
 Halium version 9 is basically for phones released with android 8 or later, in other words devices with vendor partition.  
 Devices without vendor partition or released before android 8 is suggested to see "halium 7" portings.  
+#### AB/A-Only/System-as-root?
+This GSI is compatible with any partition types. 
 
 ### Requirements for using GSI?
 The only Requirement of booting GSI is having Halium patched kernel. See Kernel patching section  
-Keep in mind having android 9 firmware installed on the device as GSI base is mandatory (GSI can be used on android 8.0 and 8.1 vendors but experimental and not supported yet)  
+Keep in mind having **android 9 firmware installed** on the device as GSI base is mandatory (GSI can be used on android 8.0 and 8.1 vendors but experimental and not supported yet)  
 
 ### Download link:
 https://build.lolinet.com/file/halium/GSI/
@@ -25,7 +27,7 @@ there's 2 way of building kernel, first is using halium boot which requires down
 
 or just build kernel standalone:
 * Get kernel source code of your device
-* Patch kernel (See common kernel patches section)
+* Patch kernel (See [common kernel patches section](https://github.com/ubports/porting-notes/wiki/Generic-system-image-(GSI)#common-kernel-patches))
 * Build and flash kernel [More info](https://forum.xda-developers.com/android/software-hacking/reference-how-to-compile-android-kernel-t3627297)
 * Flash [halium-ramdisk](https://build.lolinet.com/file/halium/GSI/tools/halium-ramdisk.zip)
 * Flash [apparmor_enabler](https://build.lolinet.com/file/halium/GSI/tools/apparmor_enabler.zip)
@@ -41,7 +43,7 @@ or just build kernel standalone:
   * [revert "tty: move tty_port workqueue to be a kthread"](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117)
 * To fix hwbinder hals crashing
   * [revert "binder: create node flag to request sender's security context"](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/d6d8b51485eaf02933055e2d201c338bca1020f6)
-* To fix qcacld3 wifi on some devices
+* If qcacld3 wifi is broken kernel have real ipa issues, our suggestion is to use clean stock source code, temp solution is to disable ipa3 but this breaks mobile data
   * [Disable IPA3](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/213b5b80308acc356c4e31c8b5be0b3e57a73e97)
 * To fix QTI service crashing
   * Pick [rmnet usb commits](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0/drivers/usb)
@@ -59,4 +61,3 @@ or just build kernel standalone:
 wget https://static.peat-network.xyz/junk/ubports/com.ubuntu.camera_3.1.2+gstdroid3_armhf.click
 pkcon install-local --allow-untrusted com.ubuntu.camera_3.1.2+gstdroid3_armhf.click
 ```
-
