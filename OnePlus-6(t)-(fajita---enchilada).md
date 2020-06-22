@@ -8,7 +8,7 @@
 |            Camera |    Y   | With bugs...       |
 |    Cellular Calls |    Y   | With bugs...       |
 |     Cellular Data |    Y   | Had problems with adding custom APN |
-|               GPS |    N   | Didn't really check, I'm able to turn it on and off |
+|               GPS |    Y   | Works fine         |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
