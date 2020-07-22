@@ -23,6 +23,8 @@ https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9
 
 Prebuilt rootfs tarballs can be found in the [releases tab](https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9/releases).
 
+At the time of writing this, [@erfanoabdi's fork](https://github.com/erfanoabdi/rootfs-builder-debos-android9) has more patches, and may work better.
+
 ### Implementation notes
 Currently all hybris/halium specific patches to LineageOS repos are kept in https://github.com/Halium/hybris-patches and need to be applied manually instead of forking individual repositories as before.
 An attempt was made to deviate as little as possible from mer-hybris setup to keep changes small
