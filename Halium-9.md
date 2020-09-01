@@ -19,11 +19,11 @@ This page attempts to collect information regarding current Halium 9 development
 
 ### UBPorts rootfs
 The changes needed to UBPorts rootfs with Halium 9 are collected as debos tool configuration in the following repo: <br>
-https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9
+https://gitlab.com/ubports/core/rootfs-builder-debos/-/blob/master/android9-generic.yaml
 
-Prebuilt rootfs tarballs can be found in the [releases tab](https://github.com/ubports-on-fxtec-pro1/rootfs-builder-debos-android9/releases).
+Prebuilt rootfs tarballs can be downloaded from [UBPorts CI](https://ci.ubports.com/job/xenial-mainline-edge-android9-rootfs/).
 
-At the time of writing this, [@erfanoabdi's fork](https://github.com/erfanoabdi/rootfs-builder-debos-android9) has more patches, and may work better.
+At the time of writing this, [@erfanoabdi's fork](https://github.com/erfanoabdi/rootfs-builder-debos-android9) has more patches, and may work better. Please submit PR upstream if you find this to be the case.
 
 ### Implementation notes
 Currently all hybris/halium specific patches to LineageOS repos are kept in https://github.com/Halium/hybris-patches and need to be applied manually instead of forking individual repositories as before.
