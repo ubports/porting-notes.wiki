@@ -62,3 +62,33 @@ After you have applied these changes, you need to `repo sync` otherwise the chan
 * use `mka recoveryimage` to only update recovery
 * Flash the resulting recovery.img 
 * Verify if you can `adb shell` into it
+
+### Check your cache partition size
+All updates first need to go to /cache folder, which is by default mounted to the cache partitions. Some cache partitions are really small, blocking us from using them. The cache partition should have at least 1GB of space. Boot into your recovery and check its size with `df`.
+
+In case your cache partition is too small, you can try the following:
+* Comment out the cache partition in your fstab file
+* Add the following entry to your init.recovery.rc:
+
+```
+on post-fs-data
+    mkdir /data
+    mount ext4 /dev/block/<device-specific-subdir>/by-name/userdata /data
+    mkdir /data/cache
+    mount none /data/cache /cache bind
+    mkdir /data/cache/recovery
+```
+
+This will ensure that data is mounted early and then create a cache folder there. This folder will then be mounted on /cache as bindmount, effectively redirecting all stuff to /data/cache. The device specific subidrectory can be obtained from the fstab file
+
+### Prepare your kernel
+Current system-image client cannot properly handle the Halium boot mode. So we need to let go our simple concept of having rootfs.img and system.img side by side. But halium-boot needs to know about it! So lets do the following:
+
+* Add the following argument to your kernel cmdline in BoardConfig.mk: `systempart=/dev/mmc...` - To find out which mmc device node you need, do an  `ls -la /dev/disk/by-partlabel/system` in the booted Ubuntu Touch system.
+* Build halium-boot. Do NOT flash it now!
+* Instead, go to fastboot mode and issue `fastboot boot halium-boot.img` to trigger a trial boot without flashing. This won´t bring you into a live system of course, as now the whole system stuff is expected to be in /system, which is probably empty. So you should get dropped to the emergency telnet mode.
+* Try `telnet 192.168.2.15` and inspect dmesg, it should confirm that it tries to mount /dev/mmc... to some place, but fails.
+
+### Check for stupid vendor partition handling
+Our special boot mode will fail if this is present in BoardConfig.mk: `BOARD_NEEDS_VENDORIMAGE_SYMLINK := true` - simply remove it.
+
