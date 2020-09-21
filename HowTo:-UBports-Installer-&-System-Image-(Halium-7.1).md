@@ -2,6 +2,8 @@
 
 So after a long journey in porting-land, you might end up with a port that is usable without too much hassle, and you want to widen the user base, also for having the benefit of automatic updates. But, getting the device into the installer can lead to some roadblocks, and we want to give a few hints here what to do to overcome them.
 
+**NOTE:** This guide is valid for Halium-7.1 only at the time being!
+
 ## Understanding the terms
 
 First, we try to explain which parts are involved and how they play together:
