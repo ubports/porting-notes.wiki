@@ -92,5 +92,6 @@ Current system-image client cannot properly handle the Halium boot mode. So we n
 * Try `telnet 192.168.2.15` and inspect dmesg, it should confirm that it tries to mount /dev/mmc... to some place, but fails.
 
 ### Check for stupid vendor partition handling
-Our special boot mode will fail if this is present in BoardConfig.mk: `BOARD_NEEDS_VENDORIMAGE_SYMLINK := true` - simply remove it.
+Our special boot mode will fail if this is present in BoardConfig.mk: `BOARD_NEEDS_VENDORIMAGE_SYMLINK := true` - up to now there is no automatic way to fix this. Our install will create a symlink loop around the vendor partition and the device wont boot properly. This has been fixed for JBB´s halium-install but not for the system-image installer.
+
 
