@@ -28,13 +28,13 @@
 |               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
-| UBPorts Installer |    N   |                    |
-|  UBPorts Recovery |    N   |                    |
+| UBPorts Installer |    N   | under testing      |
+|  UBPorts Recovery |    Y   |                    |
 |          Vibrator |    Y   |                    |
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-Guf 
+[Guf](https://github.com/stefanomelchior) 
 
 ### Source repos
 Halium status (issue #54): [https://github.com/Halium/projectmanagement/issues/54](https://github.com/Halium/projectmanagement/issues/54)
