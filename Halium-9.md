@@ -11,7 +11,6 @@ This page attempts to collect information regarding current Halium 9 development
 * either use Erfan's generic systemimage (https://t.me/ErfanGSI) or `make systemimage` to compile your own
 
 ### Current status
-* LXC container starts at least on one device, test_hwc2 works
 * Only UBPorts rootfs has been tested and it needs modifications:
   * pull in packages compiled against Android 8/9 header files
   * mount scripts and custom LXC android container config (more to follow)
