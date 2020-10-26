@@ -91,7 +91,15 @@ Current system-image client cannot properly handle the Halium boot mode. So we n
 * Instead, go to fastboot mode and issue `fastboot boot halium-boot.img` to trigger a trial boot without flashing. This won´t bring you into a live system of course, as now the whole system stuff is expected to be in /system, which is probably empty. So you should get dropped to the emergency telnet mode.
 * Try `telnet 192.168.2.15` and inspect dmesg, it should confirm that it tries to mount /dev/mmc... to some place, but fails.
 
-### Check for stupid vendor partition handling
-Our special boot mode will fail if this is present in BoardConfig.mk: `BOARD_NEEDS_VENDORIMAGE_SYMLINK := true` - up to now there is no automatic way to fix this. Our install will create a symlink loop around the vendor partition and the device wont boot properly. This has been fixed for JBB´s halium-install but not for the system-image installer.
+### Prepare installer config
+
+### Request CI build on the UBports infrastructure
+Currently a device can only be installed if:
+
+* it is built through our infrastructure and
+* The manifest is in the halium-devices repo (https://github.com/Halium/halium-devices)
+
+Open an issue here https://gitlab.com/ubports/community-ports/general/-/issues, describing your request. Add the device codename. We might come back with additional questions.
+
 
 
