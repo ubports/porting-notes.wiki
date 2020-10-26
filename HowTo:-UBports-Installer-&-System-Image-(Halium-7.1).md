@@ -92,6 +92,7 @@ Current system-image client cannot properly handle the Halium boot mode. So we n
 * Try `telnet 192.168.2.15` and inspect dmesg, it should confirm that it tries to mount /dev/mmc... to some place, but fails.
 
 ### Prepare installer config
+t.b.d.
 
 ### Request CI build on the UBports infrastructure
 Currently a device can only be installed if:
