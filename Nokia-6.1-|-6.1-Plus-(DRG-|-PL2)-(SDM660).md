@@ -9,7 +9,7 @@
 | Memory                  | 4/6 GB RAM                                                                                                                     |
 | Shipped Android Version | 8.1                                                                                                                            |
 | Storage                 | 64 GB                                                                                                                          |
-| Battery                 | Non-removable Li-Po 3060 mAh battery                                                                                           |
+| Battery                 | Non-removable Li-ion 3060 mAh battery                                                                                           |
 | Display                 | 1080 x 2280 pixels, 19:9 ratio (~432 ppi density)                                                                              |
 | Camera (Back)           | 16 MP, f/2.0, 1.0µm, PDAF, 5 MP, f/2.4, (depth)                                                                                |
 | Camera (Front)          | 16 MP, f/2.0, 1/3.1", 1.0µm                                                                                                    |
@@ -26,7 +26,7 @@
 | Memory                  | 3/4 GB RAM                                                                                                                     |
 | Shipped Android Version | 8.1                                                                                                                            |
 | Storage                 | 32/64 GB                                                                                                                       |
-| Battery                 | Non-removable Li-Po 3000 mAh battery                                                                                           |
+| Battery                 | Non-removable Li-ion 3000 mAh battery                                                                                           |
 | Display                 | 1080 x 1920 pixels, 16:9 ratio (~403 ppi density)                                                                              |
 | Camera (Back)           | 16 MP, f/2.0, 27mm (wide), 1.0µm, PDAF, Zeiss optics, dual-LED dual-tone flash, panorama, HDR, 2160p@30fps, 1080p@30fps        |
 | Camera (Front)          | 8 MP, f/2.0, 1/4", 1.12µm, 1080p@30fps                                                                                         |
