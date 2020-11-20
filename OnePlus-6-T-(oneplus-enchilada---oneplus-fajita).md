@@ -17,7 +17,7 @@
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-MrCyjaneK
+MrCyjaneK, calebccff
 
 ### Notes
 
