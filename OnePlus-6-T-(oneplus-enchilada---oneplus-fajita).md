@@ -17,7 +17,7 @@
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-MrCyjaneK, calebccff
+[@MrCyjaneK](https://github.com/MrCyjanek), [@calebccff](https://github.com/calebccff)
 
 ### Notes
 
