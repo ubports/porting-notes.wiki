@@ -24,8 +24,8 @@
 |      Boot into UI |    Y   |                    |
 |            Camera |    Y   | Requires gst-droid |
 |    Cellular Calls |    Y   |                    |
-|     Cellular Data |    N   |                    |
-|               GPS |    N   |                    |
+|     Cellular Data |    Y   |                    |
+|               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
