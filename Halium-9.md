@@ -20,7 +20,7 @@ This page attempts to collect information regarding current Halium 9 development
 The changes needed to UBPorts rootfs with Halium 9 are collected as debos tool configuration in the following repo: <br>
 https://gitlab.com/ubports/core/rootfs-builder-debos/-/blob/master/android9-generic.yaml
 
-Prebuilt rootfs tarballs can be downloaded from [UBPorts CI](https://ci.ubports.com/job/xenial-mainline-edge-android9-rootfs/).
+Prebuilt rootfs tarballs can be downloaded from [UBPorts CI](https://ci.ubports.com/job/xenial-hybris-android9-rootfs-arm64/).
 
 At the time of writing this, [@erfanoabdi's fork](https://github.com/erfanoabdi/rootfs-builder-debos-android9) has more patches, and may work better. Please submit PR upstream if you find this to be the case.
 
