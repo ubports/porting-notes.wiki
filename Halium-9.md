@@ -40,14 +40,15 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 ### Troubleshooting common issues
 
 #### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
-Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0_17052020
+Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0_17052020 in this particular order:
 
-* `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a))
-* `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117))
-* `tty: add tty_port_set_policy function` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/3024fed4d868368c5e92063ecd5a93e34fd65bed))
-* `Revert "serial: msm_serial_hs: Protect spurious irqs after wakeup irq enablement"` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/9ab188925a3d36551cb4a811acc36ab51ab9eac2))
-* `msm_serial_hs: make the Bluetooth tty thread RT` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/f96334676cd13f3fa0bbeecda3b97f1bf6254c2d))
-* `Make msm_serial_hs RT to improve bluetooth performance` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/48ef27609a4096c6369310be07056de2a1274fad))
+
+1. `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a))
+1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117))
+1. `tty: add tty_port_set_policy function` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/3024fed4d868368c5e92063ecd5a93e34fd65bed))
+1. `Revert "serial: msm_serial_hs: Protect spurious irqs after wakeup irq enablement"` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/9ab188925a3d36551cb4a811acc36ab51ab9eac2))
+1. `msm_serial_hs: make the Bluetooth tty thread RT` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/f96334676cd13f3fa0bbeecda3b97f1bf6254c2d))
+1. `Make msm_serial_hs RT to improve bluetooth performance` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/48ef27609a4096c6369310be07056de2a1274fad))
 
 #### Qualcomm devices with Linux kernel 3.18 panic with CONFIG_VT enabled
 Revert the tty-related commits
