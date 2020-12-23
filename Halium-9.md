@@ -40,7 +40,7 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 ### Troubleshooting common issues
 
 #### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
-Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0
+Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0_17052020
 
 * `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a))
 * `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117))
