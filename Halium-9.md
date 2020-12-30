@@ -52,8 +52,8 @@ Revert the following tty-related commits in this particular order:
 #### Qualcomm devices with Linux kernel 3.18 panic with CONFIG_VT enabled
 Revert the tty-related commits in this particular order:
 
-1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117.patch))
 1. `tty: add tty_port_set_policy function` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/3024fed4d868368c5e92063ecd5a93e34fd65bed.patch))
+1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117.patch))
 1. `msm_serial_hs: make the Bluetooth tty thread RT` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/f96334676cd13f3fa0bbeecda3b97f1bf6254c2d.patch))
 
 * Example for the [android_kernel_oneplus_msm8996](https://github.com/OP3-Halium/android_kernel_oneplus_msm8996/commit/e3baae0ccea2443666f2d374ee2eaa928cfe134e) - OP3(T)
