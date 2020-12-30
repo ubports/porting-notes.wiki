@@ -40,8 +40,7 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 ### Troubleshooting common issues
 
 #### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
-Revert the following tty-related commits: https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0_17052020 in this particular order:
-
+Revert the following tty-related commits in this particular order:
 
 1. `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a.patch))
 1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117.patch))
@@ -51,5 +50,8 @@ Revert the following tty-related commits: https://github.com/moto-SDM660/android
 1. `Make msm_serial_hs RT to improve bluetooth performance` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/48ef27609a4096c6369310be07056de2a1274fad.patch))
 
 #### Qualcomm devices with Linux kernel 3.18 panic with CONFIG_VT enabled
-Revert the tty-related commits
+Revert the tty-related commits in this particular order:
+
+1.
+
 * Example for the [android_kernel_oneplus_msm8996](https://github.com/OP3-Halium/android_kernel_oneplus_msm8996/commit/e3baae0ccea2443666f2d374ee2eaa928cfe134e) - OP3(T)
