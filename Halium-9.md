@@ -1,10 +1,10 @@
 This page attempts to collect information regarding current Halium 9 development which is not integrated into Halium documentation yet. Porters are expected to partly follow [Halium documentation](https://docs.halium.org/en/latest/) with changes described here.
 
 ### Basic steps 
-* Initialize the repo: repo init -u https://github.com/Halium/android -b halium-9.0 --depth=1
-* Create local manifest for your device and do repo sync
-* To apply patches run th script while being in Halium root folder: <br> `hybris-patches/apply-patches.sh --mb`
-* Make your device tree inherit from halium.mk instead of full_base_* and remove Java-dependent parts (see https://github.com/ubports-on-fxtec-pro1/android_device_fxtec_pro1/commit/b71de9a1307b094263b6d640a6b87bac4ab8bb18, https://github.com/ubports-on-fxtec-pro1/proprietary_vendor_idealte/commit/65cfe7583aaa886709b6142d8b79c276a3028ad9 as example) - search for `$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)` - It can also be named `aosp_base_telephony.mk`!
+* Initialize the repo: `repo init -u https://github.com/Halium/android -b halium-9.0 --depth=1`
+* Create local manifest for your device and do `repo sync`
+* To apply patches run this script while being in Halium root folder: <br> ```hybris-patches/apply-patches.sh --mb```
+* Make your device tree inherit from `halium.mk` instead of `full_base_*` and remove Java-dependent parts (see https://github.com/ubports-on-fxtec-pro1/android_device_fxtec_pro1/commit/b71de9a1307b094263b6d640a6b87bac4ab8bb18, https://github.com/ubports-on-fxtec-pro1/proprietary_vendor_idealte/commit/65cfe7583aaa886709b6142d8b79c276a3028ad9 as example) - search for `$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)` - It can also be named `aosp_base_telephony.mk`!
 
 * If your Android 9 device is system-as-root (A/B device), you will likely need this kernel change: https://github.com/sailfish-on-fxtecpro1/kernel-fxtec-pro1/commit/4995be221047acf5b40610e5c4eacf4b75434500. Otherwise kernel skips ramdisk and boots directly into /system partition
 * `source build/envsetup.sh && breakfast YOUR_DEVICE_CODENAME` (e.g. `cheeseburger` for OnePlus 5)
