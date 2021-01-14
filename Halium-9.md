@@ -41,7 +41,7 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 
 #### Build errors when doing `make systemimage`
 
-* If you get an error like `ninja: error: '<build>/out/soong/host/linux-x86/framework/turbine.jar', needed by...`, then try applying the changes from [this commit](https://github.com/ubports-oneplus5/android_device_oneplus_msm8998-common/commit/166f0a92058d578ea48b5acfb7ff0477b30782d0)
+* If you get an error like `ninja: error: '<build>/out/soong/host/linux-x86/framework/turbine.jar', needed by...`, then it's because there are still some Android Java packages in the image. You should remove them, but the difficult part is to find out which packages they are. One possible shortcut is to look at the Halium device tree of a similar already ported device (from the same vendor) and try applying the same changes you'll find in there.
 
 #### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
 Revert the following tty-related commits in this particular order:
