@@ -43,6 +43,20 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 
 * If you get an error like `ninja: error: '<build>/out/soong/host/linux-x86/framework/turbine.jar', needed by...`, then it's because there are still some Android Java packages in the image. You should remove them, but the difficult part is to find out which packages they are. One possible shortcut is to look at the Halium device tree of a similar already ported device (from the same vendor) and try applying the same changes you'll find in there.
 
+* If the build fails with an error like
+  ```
+    File "build/make/tools/check_radio_versions.py", line 56
+      print "*** Error opening \"%s.sha1\"; can't verify %s" % (fn, key)
+          ^
+  SyntaxError: invalid syntax
+  ```
+  it's because your Linux distribution ships python3 as the default python interpreter, while Halium still uses python2. You can workaround this by creating a virtual environment:
+  ```bash
+  virtualenv --python 2.7 ~/python27  # adjust the path to your prefs
+  source ~/python27/bin/activate
+  ```
+  You'll have to run the second line every time you want to setup your build environment (that is, everytime you run `breakfast`).
+
 #### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
 Revert the following tty-related commits in this particular order:
 
