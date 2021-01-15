@@ -1,0 +1,4 @@
+## Introduction
+This page attempts to gather information about approach for integrating Halium 9+ device ports capable of using generic halium_arm64 systemimage builds with UBPorts infrastructure for support of OTA updates and UBPorts Installer.
+
+The process attempts to make builds of device-specific parts we need to modify, such as kernel/bootimage, in an automated by CI way in a Docker container without relying on Android/Halium build system. This minimizes the device-specific building work that needs by done porter/infrastructure, but currently requires some manual configuration to produce working images and makes implementation details different from "classical" Halium-based ports.
