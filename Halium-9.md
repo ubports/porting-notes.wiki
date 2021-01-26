@@ -138,7 +138,7 @@ BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
 BOARD_VNDK_VERSION := current
 BOARD_VNDK_RUNTIME_DISABLE := true
 ```
-keeping in ming that the partition dimension must be adapted to your device. You also need to add or integrate in `device.mk`
+keeping in mind that the partition dimension must be adapted to your device. You also need to add or integrate in `device.mk`
 ```
 # VNDK
 PRODUCT_PACKAGES += \
