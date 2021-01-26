@@ -107,3 +107,15 @@ Revert the tty-related commits in this particular order:
 1. `msm_serial_hs: make the Bluetooth tty thread RT` ([link](https://github.com/zhxt/android_kernel_google_marlin/commit/583637fcdb57c681a6df5c838d2722f029a9c4a9.patch))
 
 * Example for the [android_kernel_oneplus_msm8996](https://github.com/OP3-Halium/android_kernel_oneplus_msm8996/commit/e3baae0ccea2443666f2d374ee2eaa928cfe134e) - OP3(T)
+
+
+#### Allow creation of a `SYSTEM_ROOT` (android-rootfs.img) image instead of `system.img`
+You need to add in `BoardConfig.mk` or `BoardConfigCommon.mk` the following lines:
+```
+# To enable system image
+BOARD_BUILD_SYSTEM_ROOT_IMAGE := true
+```
+During your porting, unless you use GSI images, if you would like to specify it in your installation with `halium-install`, you need to specify ```-s``` option, as follows:
+```
+$ halium-install -v -s -p ut your_rootfs.targz your_system.img
+```
