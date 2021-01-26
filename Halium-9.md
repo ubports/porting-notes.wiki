@@ -43,6 +43,22 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
 
 * If you get an error like `ninja: error: '<build>/out/soong/host/linux-x86/framework/turbine.jar', needed by...`, then it's because there are still some Android Java packages in the image. You should remove them, but the difficult part is to find out which packages they are. One possible shortcut is to look at the Halium device tree of a similar already ported device (from the same vendor) and try applying the same changes you'll find in there.
 
+* Look for and eventually grep for ```telephony-ext``` in your `device.mk` configuration file and comment it out, as follows:
+```
+PRODUCT_BOOT_JARS += \
+#    telephony-ext
+```
+or another example is:
+```
+PRODUCT_BOOT_JARS += \
+#    WfdCommon
+```
+
+* To avoid `EasternEggs.jar` errors you need to comment out any occurrency of .jar/.apk needed libraries or files. In particular, check in your device `lineage_{devicename, platformname}.mk` (at `device/your_vendor/{devicename, platformname}`) and assure to comment out
+`#$(call inherit-product, vendor/lineage/config/common_full_phone.mk)`
+and
+`#$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)`
+
 * If the build fails with an error like
   ```
     File "build/make/tools/check_radio_versions.py", line 56
@@ -56,8 +72,24 @@ cat /var/lib/lxc/android/rootfs/ueventd*.rc /vendor/ueventd*.rc | grep ^/dev | s
   source ~/python27/bin/activate
   ```
   You'll have to run the second line every time you want to setup your build environment (that is, everytime you run `breakfast`).
+  
+  As an alternative, you can:
+  ```
+    $ sudo update-alternatives --config python
+    There are 2 choices for the alternative python (providing /usr/bin/python).
 
-#### Qualcomm devices with Linux kernel 4.4 panic with CONFIG_VT enabled
+    Selection    Path                Priority   Status
+    ------------------------------------------------------------
+    * 0            /usr/bin/python3.7   2         auto mode
+      1            /usr/bin/python2.7   1         manual mode
+      2            /usr/bin/python3.7   2         manual mode
+
+    Press <enter> to keep the current choice[*], or type selection number: 1
+    update-alternatives: using /usr/bin/python2.7 to provide /usr/bin/python (python) in manual mode
+    $
+  ```
+
+#### Qualcomm devices with Linux kernel 4.4 panic with `CONFIG_VT` enabled
 Revert the following tty-related commits in this particular order:
 
 1. `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a.patch))
