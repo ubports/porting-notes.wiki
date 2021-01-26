@@ -119,3 +119,29 @@ During your porting, unless you use GSI images, if you would like to specify it 
 ```
 $ halium-install -v -s -p ut your_rootfs.targz your_system.img
 ```
+#### Treblerizing your not-treble device
+Although it might pose at risk you device, you might need to treblerize your device by creating a `vendor` partition, previously not foreseen in other device.
+For instance, in device msm8953, you can convert an `oem` partition into a `vendor` as follows:
+[https://github.com/Sohamlad7/android_kernel_motorola_msm8937/commit/cbe246c5f38ae7743311849ff64edfdbf2419e06#diff-10d64499f13f6f9b8be9d3a43b5250983234dede9d3bca038f25788c51923d0a](https://github.com/Sohamlad7/android_kernel_motorola_msm8937/commit/cbe246c5f38ae7743311849ff64edfdbf2419e06#diff-10d64499f13f6f9b8be9d3a43b5250983234dede9d3bca038f25788c51923d0a)
+
+In this case, it might usefull to force the system to create a vendor image with `mka vendorimage` command, by adding in `BoardConfig.mk` (as in device LG V20) the following lines:
+```
+# Require for treble
+BOARD_VENDORIMAGE_PARTITION_SIZE := 665845760
+BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
+PRODUCT_FULL_TREBLE_OVERRIDE := true
+TARGET_COPY_OUT_VENDOR := vendor
+BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
+
+# VNDK
+# PRODUCT_USE_VNDK_OVERRIDE := false
+BOARD_VNDK_VERSION := current
+BOARD_VNDK_RUNTIME_DISABLE := true
+```
+keeping in ming that the partition dimension must be adapted to your device. You also need to add or integrate in `device.mk`
+```
+# VNDK
+PRODUCT_PACKAGES += \
+    libstdc++.vendor \
+    vndk_package
+```
