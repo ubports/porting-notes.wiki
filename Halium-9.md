@@ -90,7 +90,7 @@ and
   ```
 
 #### Qualcomm devices with Linux kernel 4.4 panic with `CONFIG_VT` enabled
-Revert the following tty-related commits in this particular order:
+Apply these patches in this particular order:
 
 1. `tty: check before stopping kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/2fabaace47075980d0250b0459925bab05adb30a.patch))
 1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/6e9ee368bf929a8c9ddafff1d2bb8d0bcca55117.patch))
@@ -100,7 +100,7 @@ Revert the following tty-related commits in this particular order:
 1. `Make msm_serial_hs RT to improve bluetooth performance` ([link](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/48ef27609a4096c6369310be07056de2a1274fad.patch))
 
 #### Qualcomm devices with Linux kernel 3.18 panic with CONFIG_VT enabled
-Revert the tty-related commits in this particular order:
+Apply these patches in this particular order:
 
 1. `tty: move tty_port workqueue to be a kthread` ([link](https://github.com/zhxt/android_kernel_google_marlin/commit/ab16aa5630c68e10607ab353e873561fa5030df8.patch))
 1. `tty: add tty_port_set_policy function` ([link](https://github.com/zhxt/android_kernel_google_marlin/commit/dc17dada7bac1ea74bcc66024f706025d362a177.patch))
