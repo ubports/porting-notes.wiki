@@ -9,7 +9,7 @@ Device tree: https://github.com/00p513-dev/halium_device_motorola_channel
 |         Component | Status | Details            |
 |------------------:|:------:|--------------------|
 |      SSH over USB |    Y   |                    |
-|          AppArmor |        |                    |
+|          AppArmor |    Y   |                    |
 |      Boot into UI |    N   |                    |
 |            Camera |        |                    |
 |    Cellular Calls |        |                    |
