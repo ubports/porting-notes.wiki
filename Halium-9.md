@@ -54,7 +54,7 @@ PRODUCT_BOOT_JARS += \
 #    WfdCommon
 ```
 
-* To avoid `EasternEggs.jar` errors you need to comment out any occurrency of .jar/.apk needed libraries or files. In particular, check in your device `lineage_{devicename, platformname}.mk` (at `device/your_vendor/{devicename, platformname}`) and assure to comment out
+* To avoid `EasterEggs.jar` errors you need to comment out any occurrency of .jar/.apk needed libraries or files. In particular, check in your device `lineage_{devicename, platformname}.mk` (at `device/your_vendor/{devicename, platformname}`) and assure to comment out
 `#$(call inherit-product, vendor/lineage/config/common_full_phone.mk)`
 and
 `#$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)`
