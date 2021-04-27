@@ -34,7 +34,7 @@ or just build kernel standalone:
 
 ### Common kernel patches:
 * First of all patch defconfig using this [script](https://github.com/erfanoabdi/halium-boot/blob/halium-9.0/check-kernel-config)
-* In order to get media working you need to update in apparmor in kernel, check links blew as example
+* In order to get media working you need to update in apparmor in kernel, check links below as example
   * [3.18 apparmor patches](https://github.com/MotoZ-2016/android_kernel_motorola_msm8996/commits/halium-9.0/security/apparmor)
   * [4.4 apparmor patches](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0/security/apparmor)
   * [4.9 apparmor patches](https://github.com/erfanoabdi/android_kernel_motorola_sdm632/commits/halium-9.0/security/apparmor)
