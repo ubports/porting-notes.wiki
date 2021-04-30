@@ -15,7 +15,7 @@ The only Requirement of booting GSI is having Halium patched kernel. See Kernel 
 Keep in mind having **android 9 firmware installed** on the device as GSI base is mandatory (GSI can be used on android 8.0 and 8.1 vendors but experimental and not supported yet)  
 
 ### Download link:
-https://build.lolinet.com/file/halium/GSI/
+https://mirrors.lolinet.com/firmware/halium/GSI/
 
 ### How to install GSI?
 * FORMAT data in custom recovery (TWRP recommended)
@@ -29,8 +29,8 @@ or just build kernel standalone:
 * Get kernel source code of your device
 * Patch kernel (See [common kernel patches section](https://github.com/ubports/porting-notes/wiki/Generic-system-image-(GSI)#common-kernel-patches))
 * Build and flash kernel [More info](https://forum.xda-developers.com/android/software-hacking/reference-how-to-compile-android-kernel-t3627297)
-* Flash [halium-ramdisk](https://build.lolinet.com/file/halium/GSI/tools/halium-ramdisk.zip)
-* Flash [apparmor_enabler](https://build.lolinet.com/file/halium/GSI/tools/apparmor_enabler.zip)
+* Flash [halium-ramdisk](https://mirrors.lolinet.com/firmware/halium/GSI/tools/halium-ramdisk.zip)
+* Flash [apparmor_enabler](https://mirrors.lolinet.com/firmware/halium/GSI/tools/apparmor_enabler.zip)
 
 ### Common kernel patches:
 * First of all patch defconfig using this [script](https://github.com/erfanoabdi/halium-boot/blob/halium-9.0/check-kernel-config)
@@ -53,7 +53,7 @@ or just build kernel standalone:
   * Pick [anbox Binder](https://github.com/ubports-lavender/kernel/commit/4f1985f0864418b59a87fedff7ebf3d59d9f6c93) and [configs](https://github.com/ubports-lavender/kernel/commit/31eafeddb9ca2015546c17fc1c665955c13214d9)
 
 ### Troubleshooting:
-* If device crashed to "Failed to boot" on networks, flash [Halium-boot_no_console_patch](https://build.lolinet.com/file/halium/GSI/tools/Halium-boot_no_console_patch.zip)
+* If device crashed to "Failed to boot" on networks, flash [Halium-boot_no_console_patch](https://mirrors.lolinet.com/firmware/halium/GSI/tools/Halium-boot_no_console_patch.zip)
 * Password is "phablet"
 * To connect to shell use `ssh phablet@10.15.19.82`
 * In order to get camera working need to run commands blew in terminal:
