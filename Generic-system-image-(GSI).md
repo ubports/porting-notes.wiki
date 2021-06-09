@@ -56,7 +56,7 @@ or just build kernel standalone:
 * If device crashed to "Failed to boot" on networks, flash [Halium-boot_no_console_patch](https://mirrors.lolinet.com/firmware/halium/GSI/tools/Halium-boot_no_console_patch.zip)
 * Password is "phablet"
 * To connect to shell use `ssh phablet@10.15.19.82`
-* In order to get camera working need to run commands blew in terminal:
+* In order to get camera working need to run commands below in terminal:
 ```
 wget https://static.peat-network.xyz/junk/ubports/com.ubuntu.camera_3.1.2+gstdroid3_armhf.click
 pkcon install-local --allow-untrusted com.ubuntu.camera_3.1.2+gstdroid3_armhf.click
