@@ -30,7 +30,6 @@ or just build kernel standalone:
 * Patch kernel (See [common kernel patches section](https://github.com/ubports/porting-notes/wiki/Generic-system-image-(GSI)#common-kernel-patches))
 * Build and flash kernel [More info](https://forum.xda-developers.com/android/software-hacking/reference-how-to-compile-android-kernel-t3627297)
 * Flash [halium-ramdisk](https://mirrors.lolinet.com/firmware/halium/GSI/tools/halium-ramdisk.zip)
-* Flash [apparmor_enabler](https://mirrors.lolinet.com/firmware/halium/GSI/tools/apparmor_enabler.zip)
 
 ### Common kernel patches:
 * First of all patch defconfig using this [script](https://github.com/erfanoabdi/halium-boot/blob/halium-9.0/check-kernel-config)
