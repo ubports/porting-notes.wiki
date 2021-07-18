@@ -5,9 +5,9 @@
 |------------------:|:------:|--------------------|
 |          AppArmor |    Y   |                    |
 |      Boot into UI |    Y   |                    |
-|            Camera |    Y   | With bugs... - If app crashes after taking photo try switching cameras and turning flash on, and off       |
+|            Camera |    Y   |                    |
 |    Cellular Calls |    Y   | With bugs...       |
-|     Cellular Data |    Y   | Had problems with adding custom APN |
+|     Cellular Data |    Y   |                    |
 |               GPS |    Y   | Works fine         |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
@@ -17,7 +17,7 @@
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-[@MrCyjaneK](https://github.com/MrCyjanek), [@calebccff](https://github.com/calebccff)
+[@MrCyjaneK](https://github.com/MrCyjanek), [@calebccff](https://github.com/calebccff), [@SevralT](https://github.com/SevralT)
 
 ### Notes
 
