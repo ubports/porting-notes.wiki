@@ -1,20 +1,20 @@
 ![](https://cdn.opstatics.com/store/20170907/assets/images/events/2018/08/6t/overview/design_back.jpg)
 
 ### Port status
-|         Component | Status | Details            |
-|------------------:|:------:|--------------------|
-|          AppArmor |    Y   |                    |
-|      Boot into UI |    Y   |                    |
-|            Camera |    Y   |                    |
-|    Cellular Calls |    Y   | With bugs...       |
-|     Cellular Data |    Y   |                    |
-|               GPS |    Y   | Works fine         |
-|           Sensors |    Y   |                    |
-|             Sound |    Y   |                    |
-| UBPorts Installer |    N   |                    |
-|  UBPorts Recovery |    N   |                    |
-|          Vibrator |    Y   |                    |
-|             Wi-Fi |    Y   |                    |
+|         Component | Status | Details                                     |
+|------------------:|:------:|---------------------------------------------|
+|          AppArmor |    Y   |                                             |
+|      Boot into UI |    Y   |                                             |
+|            Camera |    Y   |                                             |
+|    Cellular Calls |    Y   | With bugs...                                |
+|     Cellular Data |    Y   |                                             |
+|               GPS |    Y   | Works fine                                  |
+|           Sensors |    Y   |                                             |
+|             Sound |    Y   |                                             |
+| UBPorts Installer |    Y   | Installer config created but not merged yet |
+|  UBPorts Recovery |    Y   |                                             |
+|          Vibrator |    Y   |                                             |
+|             Wi-Fi |    Y   |                                             |
 
 ### Maintainer(s)
 [@MrCyjaneK](https://github.com/MrCyjanek), [@calebccff](https://github.com/calebccff), [@SevralT](https://github.com/SevralT)
