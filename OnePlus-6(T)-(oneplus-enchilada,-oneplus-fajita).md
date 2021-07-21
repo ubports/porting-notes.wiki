@@ -21,5 +21,5 @@
 
 ### Notes
 
-I've tried to take notes of as many things that happened during the installation and write them down as .txt files, [notes and downloads are here](http://oldpc.mrcyjanek.net/files/index.php?drive=all&p=%2FDocuments%2FPorting%2Ffajita%2Fubuntu-touch)
+I've tried to take notes of as many things that happened during the installation and write them down as .txt files, [notes and downloads are here](http://oldpc.mrcyjanek.net/files/:D/Documents/Porting/)
 Or go you can go directly to [lolinet](https://build.lolinet.com/file/halium/fajita/) and follow Halium 9 porting guide, but I've run over weird issues while doing so.
