@@ -29,13 +29,12 @@
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
 | UBPorts Installer |    N   |                    |
-|  UBPorts Recovery |    N   |                    |
+|  UBPorts Recovery |    Y   |                    |
 |          Vibrator |    Y   |                    |
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
 - mintphin
-- maffeen
 
 ### Source repos
 [https://github.com/mintphin/lunecrash](https://github.com/mintphin/lunecrash)
