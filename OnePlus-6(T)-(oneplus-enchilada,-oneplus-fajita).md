@@ -6,12 +6,12 @@
 |          AppArmor |    Y   |                                             |
 |      Boot into UI |    Y   |                                             |
 |            Camera |    Y   |                                             |
-|    Cellular Calls |    Y   | With bugs...                                |
+|    Cellular Calls |    Y   |                                             |
 |     Cellular Data |    Y   |                                             |
-|               GPS |    Y   | Works fine                                  |
+|               GPS |    Y   |                                             |
 |           Sensors |    Y   |                                             |
 |             Sound |    Y   |                                             |
-| UBPorts Installer |    Y   | Installer config created but not merged yet |
+| UBPorts Installer |    Y   |                                             |
 |  UBPorts Recovery |    Y   |                                             |
 |          Vibrator |    Y   |                                             |
 |             Wi-Fi |    Y   |                                             |
