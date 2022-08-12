@@ -37,4 +37,5 @@
 - nixgoat
 
 ### Source repos
-[Kernel](https://gitlab.com/ubports/porting/community-ports/android9/xiaomi-mi-a3/kernel-xiaomi-laurel_sprout)
+* [Kernel tree](https://gitlab.com/ubports/porting/community-ports/android9/xiaomi-mi-a3/kernel-xiaomi-laurel_sprout)
+* [Device tree](https://gitlab.com/ubports/porting/community-ports/android9/xiaomi-mi-a3/xiaomi-laurel_sprout)
