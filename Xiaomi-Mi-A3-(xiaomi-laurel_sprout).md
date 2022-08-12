@@ -28,13 +28,13 @@
 |               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
 |             Sound |    Y   |                    |
-| UBPorts Installer |    N   |                    |
+| UBPorts Installer |    Y   |                    |
 |  UBPorts Recovery |    Y   |                    |
 |          Vibrator |    Y   |                    |
 |             Wi-Fi |    Y   |                    |
 
 ### Maintainer(s)
-- mintphin
+- nixgoat
 
 ### Source repos
 [https://github.com/mintphin/lunecrash](https://github.com/mintphin/lunecrash)
