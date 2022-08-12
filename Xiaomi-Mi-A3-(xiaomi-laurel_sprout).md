@@ -37,4 +37,4 @@
 - nixgoat
 
 ### Source repos
-[https://github.com/mintphin/lunecrash](https://github.com/mintphin/lunecrash)
+[Kernel](https://gitlab.com/ubports/porting/community-ports/android9/xiaomi-mi-a3/kernel-xiaomi-laurel_sprout)
