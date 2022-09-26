@@ -43,7 +43,7 @@ To get media working correctly, you need to update AppArmor in the kernel. Check
 > [Kernel 4.9 Patches](https://github.com/erfanoabdi/android_kernel_motorola_sdm632/commits/halium-9.0/security/apparmor) \
 > [Kernel 4.14 Patches](https://github.com/kdrag0n/proton_zf6/commits/halium/security/apparmor)
 
-To fix very early crashes (with no trace in `/proc/last_kmsg`) on Samsung Qualcomm devices after enabling `CONFIG_APPARMOR`:
+To fix very early crashes (with no trace in `/proc/last_kmsg`) on Samsung Qualcomm devices after enabling `CONFIG_SECURITY_APPARMOR`:
 > disable `CONFIG_RKP_CFP`, `CONFIG_RKP_CFP_JOPP`, `CONFIG_RKP_CFP_ROPP` (Qualcomm RKP control flow protection) and `CONFIG_FIVE` (Samsung file-based task integrity verifier). Those conflict with security modules that are not SELinux.
 
 Fix device bootloop to `fastboot` after enabling `CONFIG_VT`
