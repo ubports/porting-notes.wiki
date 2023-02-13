@@ -64,6 +64,9 @@ To load kernel modules from the vendor partition
 To run `anbox`
 > Pick [`anbox` Binder](https://github.com/ubuntu-touch-lavender/kernel/commit/4f1985f0864418b59a87fedff7ebf3d59d9f6c93) and [configs](https://github.com/ubuntu-touch-lavender/kernel/commit/31eafeddb9ca2015546c17fc1c665955c13214d9)
 
+On msm-4.19 and later, the `synx` driver (part of the camera stack) has a bug with large PIDs. If you see your camera HAL crashing for no obvious reason after a certain amount of uptime, try the following patch
+> [msm: synx: Prevent synx base ids from being negative](https://github.com/PeterCxy/kernel_sony_sm8250/commit/f44e8c89001a2e2e6b0142ab8bb2739c171b0046)
+
 ## Troubleshooting
 If the device crashed to *Failed to Boot* on networks, try flashing [Halium-boot\_no\_console\_patch](https://mirrors.lolinet.com/firmware/halium/GSI/tools/Halium-boot_no_console_patch.zip)
 
