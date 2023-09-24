@@ -43,15 +43,12 @@ And that's it! Now lets go through a few preconditions for making a device insta
 ### Add modifications for recovery
 UBports Recovery is included already in the Halium manifest, but unfortunately not all necessary changes are already there. So first we need to add/replace a few repos in the manifest for your device. Please just the entire list from here:
 
-```
-    <remote name="beidl" fetch="git://github.com/fredldotme" />
+```xml
+    <remote name="beidl" fetch="https://github.com/fredldotme" />
+
     <project path="external/gpg" name="android_external_gpg" revision="halium-7.1" remote="beidl" />
     <remove-project path="external/toybox" name="android_external_toybox" />
     <project path="external/toybox" name="android_external_toybox" revision="halium-7.1" remote="beidl" />
-
-    <remote name="ubp" fetch="https://github.com/ubports/" revision="halium-7.1" />
-    <remove-project path="bootable/recovery" name="android_bootable_recovery" />
-    <project path="bootable/recovery" name="android_bootable_recovery" remote="ubp" />
 
     <remove-project path="system/core" name="Halium/android_system_core" />
     <project path="system/core" name="Halium/android_system_core" groups="pdk" remote="hal" revision="halium-7.1-adbroot" />
