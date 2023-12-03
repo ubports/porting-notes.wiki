@@ -55,6 +55,8 @@ To fix `hwbinder` HALs crashing
 If `qcacld3` wifi is broken, the kernel has real IPA issues. The suggestion is to use the clean, stock source code. A temporary solution is to disable `ipa3`. However this breaks mobile data
 > [Disable IPA3](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commit/213b5b80308acc356c4e31c8b5be0b3e57a73e97)
 
+> Make a new service that does echo 1 > /dev/ipa and make it run with systemd on boot
+
 Fix QTI Service crashing
 > [rmnet USB Commits](https://github.com/moto-SDM660/android_kernel_motorola_sdm660/commits/halium-9.0/drivers/usb)
 
